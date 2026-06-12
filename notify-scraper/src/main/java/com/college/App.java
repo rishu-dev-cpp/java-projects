@@ -10,8 +10,8 @@ import java.nio.file.Paths;
 public class App {
 
     // TELEGRAM CREDENTIALS HERE
-    private static final String BOT_TOKEN = "";
-    private static final String CHAT_ID = "";
+    private static final String BOT_TOKEN = "YOUR_BOT_TOKEN_HERE";
+    private static final String CHAT_ID = "YOUR_CHAT_ID_HERE";
     
     // This file will only store one line: the URL of the last notice sent
     private static final String FILE_NAME = "last_notice.txt";
